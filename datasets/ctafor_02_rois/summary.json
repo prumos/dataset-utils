@@ -1,0 +1,245 @@
+{
+    "base_count": {
+        "cyclist": 735,
+        "motorcyclist": 3230,
+        "pedestrian": 4598
+    },
+    "roi_count": {
+        "motorcyclist": 9314,
+        "cyclist": 2187,
+        "pedestrian": 10936
+    },
+    "base_splits": {
+        "train": 2042,
+        "val": 361,
+        "test": 355
+    },
+    "roi_splits": {
+        "train": 15119,
+        "val": 2671,
+        "test": 1775
+    },
+    "aguanambiVSalbuquerque.json": {
+        "base_resolution": {
+            "1920x1080": 173
+        },
+        "base_count": {
+            "cyclist": 96,
+            "motorcyclist": 388,
+            "pedestrian": 630
+        },
+        "base_splits": {
+            "train": 147,
+            "val": 26
+        },
+        "roi_splits": {
+            "train": 1029,
+            "val": 182
+        },
+        "rois": {
+            "720x720": 173,
+            "600x600": 346,
+            "800x800": 346,
+            "900x900": 173,
+            "730x730": 173
+        },
+        "roi_count": {
+            "motorcyclist": 802,
+            "cyclist": 217,
+            "pedestrian": 1250
+        }
+    },
+    "desmoreiraVSantsales.json": {
+        "base_resolution": {
+            "1280x720": 325
+        },
+        "base_count": {
+            "cyclist": 160,
+            "motorcyclist": 243,
+            "pedestrian": 1010
+        },
+        "base_splits": {
+            "train": 276,
+            "val": 49
+        },
+        "roi_splits": {
+            "train": 1656,
+            "val": 294
+        },
+        "rois": {
+            "720x720": 650,
+            "600x600": 1300
+        },
+        "roi_count": {
+            "cyclist": 580,
+            "motorcyclist": 863,
+            "pedestrian": 2944
+        }
+    },
+    "lucarneiroVSborgesmelo.json": {
+        "base_resolution": {
+            "1920x1080": 491
+        },
+        "base_count": {
+            "motorcyclist": 717,
+            "pedestrian": 363,
+            "cyclist": 91
+        },
+        "base_splits": {
+            "train": 417,
+            "val": 74
+        },
+        "roi_splits": {
+            "train": 2919,
+            "val": 518
+        },
+        "rois": {
+            "1080x1080": 982,
+            "720x720": 982,
+            "750x640": 491,
+            "800x750": 491,
+            "800x800": 491
+        },
+        "roi_count": {
+            "motorcyclist": 2022,
+            "pedestrian": 940,
+            "cyclist": 275
+        }
+    },
+    "pontesvieiraVSvisconde.json": {
+        "base_resolution": {
+            "1920x1080": 85
+        },
+        "base_count": {
+            "motorcyclist": 129,
+            "pedestrian": 58,
+            "cyclist": 21
+        },
+        "base_splits": {
+            "train": 72,
+            "val": 13
+        },
+        "roi_splits": {
+            "train": 360,
+            "val": 65
+        },
+        "rois": {
+            "800x800": 340,
+            "720x720": 85
+        },
+        "roi_count": {
+            "motorcyclist": 197,
+            "pedestrian": 83,
+            "cyclist": 43
+        }
+    },
+    "studartVSabolicao.json": {
+        "base_resolution": {
+            "1920x1080": 649
+        },
+        "base_count": {
+            "motorcyclist": 475,
+            "pedestrian": 475,
+            "cyclist": 60
+        },
+        "base_splits": {
+            "train": 552,
+            "val": 97
+        },
+        "roi_splits": {
+            "train": 5520,
+            "val": 970
+        },
+        "rois": {
+            "800x800": 3245,
+            "900x900": 649,
+            "600x600": 1947,
+            "740x740": 649
+        },
+        "roi_count": {
+            "motorcyclist": 1594,
+            "pedestrian": 1433,
+            "cyclist": 204
+        }
+    },
+    "studartVSantsales.json": {
+        "base_resolution": {
+            "1280x720": 519
+        },
+        "base_count": {
+            "motorcyclist": 373,
+            "pedestrian": 568,
+            "cyclist": 126
+        },
+        "base_splits": {
+            "train": 441,
+            "val": 78
+        },
+        "roi_splits": {
+            "train": 3087,
+            "val": 546
+        },
+        "rois": {
+            "600x600": 2076,
+            "720x720": 1038,
+            "640x640": 519
+        },
+        "roi_count": {
+            "motorcyclist": 1447,
+            "pedestrian": 1789,
+            "cyclist": 398
+        }
+    },
+    "studartVSpontesvieira.json": {
+        "base_resolution": {
+            "1280x720": 355
+        },
+        "base_count": {
+            "pedestrian": 908,
+            "cyclist": 102,
+            "motorcyclist": 497
+        },
+        "base_splits": {
+            "test": 355
+        },
+        "roi_splits": {
+            "test": 1775
+        },
+        "rois": {
+            "640x640": 355,
+            "600x600": 1065,
+            "720x720": 355
+        },
+        "roi_count": {
+            "pedestrian": 1673,
+            "cyclist": 305,
+            "motorcyclist": 1733
+        }
+    },
+    "tristaoVSduquecaxias.json": {
+        "base_resolution": {
+            "1280x720": 161
+        },
+        "base_count": {
+            "motorcyclist": 408,
+            "pedestrian": 586,
+            "cyclist": 79
+        },
+        "base_splits": {
+            "train": 137,
+            "val": 24
+        },
+        "roi_splits": {
+            "train": 548,
+            "val": 96
+        },
+        "rois": {
+            "600x600": 644
+        },
+        "roi_count": {
+            "pedestrian": 824,
+            "motorcyclist": 656,
+            "cyclist": 165
+        }
+    }
+}

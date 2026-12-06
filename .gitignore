@@ -11,7 +11,10 @@ label_studio/local_store/
 label_studio/local_store.zip
 
 # Generated datasets
-datasets/
+datasets/*
+!datasets/*/
+datasets/*/*
+!datasets/*/summary.json
 
 # Models
 *.pt
