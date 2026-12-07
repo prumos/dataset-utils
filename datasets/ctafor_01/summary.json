@@ -1,0 +1,83 @@
+{
+    "base_count": {
+        "cyclist": 441,
+        "motorcyclist": 1715,
+        "pedestrian": 2845
+    },
+    "roi_count": {},
+    "base_splits": {
+        "train": 1208,
+        "val": 212,
+        "test": 355
+    },
+    "roi_splits": {},
+    "desmoreiraVSantsales_09apr19.json": {
+        "base_resolution": {
+            "1280x720": 325
+        },
+        "base_count": {
+            "cyclist": 160,
+            "motorcyclist": 243,
+            "pedestrian": 1010
+        },
+        "base_splits": {
+            "train": 276,
+            "val": 49
+        }
+    },
+    "lucarneiroVSborgesmelo_08jun21.json": {
+        "base_resolution": {
+            "1920x1080": 370
+        },
+        "base_count": {
+            "motorcyclist": 514,
+            "pedestrian": 287,
+            "cyclist": 58
+        },
+        "base_splits": {
+            "train": 315,
+            "val": 55
+        }
+    },
+    "studartVSabolicao_10jun21.json": {
+        "base_resolution": {
+            "1920x1080": 410
+        },
+        "base_count": {
+            "motorcyclist": 253,
+            "pedestrian": 283,
+            "cyclist": 26
+        },
+        "base_splits": {
+            "train": 349,
+            "val": 61
+        }
+    },
+    "studartVSantsales_08jun21.json": {
+        "base_resolution": {
+            "1280x720": 315
+        },
+        "base_count": {
+            "motorcyclist": 208,
+            "pedestrian": 357,
+            "cyclist": 95
+        },
+        "base_splits": {
+            "train": 268,
+            "val": 47
+        }
+    },
+    "studartVSpontesvieira_09apr19.json": {
+        "base_resolution": {
+            "1280x720": 355
+        },
+        "base_count": {
+            "pedestrian": 908,
+            "cyclist": 102,
+            "motorcyclist": 497
+        },
+        "base_splits": {
+            "test": 355
+        }
+    }
+}
