@@ -41,6 +41,7 @@ def prepare_yolo_dataset(
         "base_splits": defaultdict(int),
         "roi_splits": defaultdict(int),
     }
+    rois = config.get("rois", {})
     for project_config in config["projects"].values():
         image_detec_map = {}
         project_summary = defaultdict(lambda: defaultdict(int))
@@ -80,7 +81,6 @@ def prepare_yolo_dataset(
                     [project_config["splits"][split] for split in splits]
                 ),
             )
-        project_rois = project_config.get("rois", {})
         resize = project_config.get("resize", config.get("resize", None))
         for split, images in zip(splits, image_splits):
             if not images:
@@ -93,17 +93,13 @@ def prepare_yolo_dataset(
                 save_dir
             ).as_posix()
             for image_path in images:
-                try:
-                    parent_rois = config["rois"][image_path.parts[-2]]
-                except KeyError:
-                    parent_rois = {}
-                rois = project_rois | parent_rois
-                if rois and not disable_rois:
-                    dataset_summary["roi_splits"][split] += len(rois)
-                    project_summary["roi_splits"][split] += len(rois)
+                img_rois = rois.get(image_path.stem.split("_", maxsplit=1)[0], None)
+                if img_rois and not disable_rois:
+                    dataset_summary["roi_splits"][split] += len(img_rois)
+                    project_summary["roi_splits"][split] += len(img_rois)
                     detection = image_detec_map[image_path]
                     with Image.open(image_path) as img:
-                        for name, coords in rois.items():
+                        for name, coords in img_rois.items():
                             roi_img = img.crop(coords)
                             roi_detec = detection_utils.crop_detection(
                                 detection,
