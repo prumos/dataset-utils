@@ -19,7 +19,7 @@ def _main(
         for task in label_studio.load_json_project(project):
             image: str = task["data"]["image"]
             image = image.removeprefix(label_studio.LOCAL_FILES_PREFIX)
-            prefix = Path(image).stem.split("_", maxsplit=1)[0]
+            prefix = "_".join(Path(image).stem.split("_")[:2])
             tasks_by_prefix[prefix].append(task)
     for prefix, tasks in tasks_by_prefix.items():
         prefix_project = save_dir / f"{prefix}.json"
